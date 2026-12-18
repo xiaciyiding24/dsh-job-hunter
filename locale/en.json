@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Job hunter",
+    "description": "End-to-end job-hunting toolkit for campus, experienced, intern and public-sector candidates: profile building and validation, verifiable search plans and timelines, JD parsing with explainable 8-dimension matching, evidence-graded employer background checks, ATS-aware tailored resumes and cover letters, consent-based web-form fill plans with read-back verification, application tracking with ICS calendar export, interview packs including AI video interviews, salary negotiation scripts, offer comparison and full job-search briefings. Exposes 24 mcp__jobhunter__* tools to DSH (23 workflow tools plus check_environment). Pure Python standard library: needs a local Python 3.10+ interpreter, no pip packages and no API key; start with mcp__jobhunter__check_environment to verify the setup. The engine runs fully offline and never invents job postings or candidate facts; online searching and form filling are performed by host tools. Personal data (profile, application board, exported calendar) stays local in ~/.job_hunter and is never sent anywhere. If Python 3.10+ is not on PATH, set JOBHUNTER_PYTHON to the interpreter path before starting DSH. Disabling the plugin removes its tools and guide without deleting the data in ~/.job_hunter. Results are decision support, not a guarantee of any job, interview or offer.",
+    "detail": "docs/DETAIL.md"
+  }
+}

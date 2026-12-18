@@ -1,0 +1,52 @@
+{
+  "name": "dsh-job-hunter",
+  "version": "1.0.0",
+  "description": "Job-hunting copilot for DeepSeek Harness: profile building, verifiable search plans, explainable JD matching, evidence-graded employer checks, ATS resumes, consent-based form-fill plans, application tracking, interview packs and offer comparison - 24 offline MCP tools, pure Python standard library.",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "exports": {
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon.svg": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "scripts",
+    "jobhunter",
+    "data",
+    "skill",
+    "README.md",
+    "LICENSE",
+    "requirements.txt"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh-market",
+    "mcp",
+    "job-hunter",
+    "job-search",
+    "resume",
+    "interview",
+    "offer",
+    "ats",
+    "求职",
+    "简历",
+    "面试",
+    "校招",
+    "背调",
+    "谈薪"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <!-- Panel A: seeker profile card -->
+  <rect x="32" y="48" width="162" height="204" rx="14" fill="#F6FAFF" stroke="#235C9F" stroke-width="3"/>
+  <circle cx="76" cy="98" r="20" fill="#8DC2EE"/>
+  <path d="M76 88a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13zm-11 24c1.6-6 6-9 11-9s9.4 3 11 9z" fill="#F6FAFF"/>
+  <rect x="108" y="86" width="66" height="10" rx="5" fill="#235C9F"/>
+  <rect x="108" y="104" width="46" height="8" rx="4" fill="#B5D7F4"/>
+  <rect x="52" y="140" width="44" height="14" rx="7" fill="#DCEBFA" stroke="#8DC2EE" stroke-width="1.5"/>
+  <rect x="104" y="140" width="56" height="14" rx="7" fill="#DCEBFA" stroke="#8DC2EE" stroke-width="1.5"/>
+  <rect x="52" y="162" width="64" height="14" rx="7" fill="#DCEBFA" stroke="#8DC2EE" stroke-width="1.5"/>
+  <rect x="52" y="204" width="122" height="12" rx="6" fill="#D8E6F5"/>
+  <rect x="52" y="204" width="88" height="12" rx="6" fill="#F2B544"/>
+  <rect x="52" y="226" width="122" height="8" rx="4" fill="#DCEBFA"/>
+
+  <!-- Arrow 1 -->
+  <path d="M200 141h22v-9l16 18-16 18v-9h-22z" fill="#235C9F"/>
+
+  <!-- Panel B: explainable match scoring -->
+  <rect x="240" y="48" width="162" height="204" rx="14" fill="#F6FAFF" stroke="#235C9F" stroke-width="3"/>
+  <rect x="258" y="74" width="18" height="24" rx="3" fill="#8DC2EE"/>
+  <rect x="284" y="80" width="56" height="10" rx="5" fill="#D8E6F5"/>
+  <rect x="284" y="80" width="50" height="10" rx="5" fill="#F2B544"/>
+  <rect x="258" y="112" width="18" height="24" rx="3" fill="#8DC2EE"/>
+  <rect x="284" y="118" width="56" height="10" rx="5" fill="#D8E6F5"/>
+  <rect x="284" y="118" width="34" height="10" rx="5" fill="#2F6DB5"/>
+  <rect x="258" y="150" width="18" height="24" rx="3" fill="#8DC2EE"/>
+  <rect x="284" y="156" width="56" height="10" rx="5" fill="#D8E6F5"/>
+  <rect x="284" y="156" width="18" height="10" rx="5" fill="#8DC2EE"/>
+  <circle cx="364" cy="206" r="22" fill="none" stroke="#D8E6F5" stroke-width="8"/>
+  <path d="M364 184a22 22 0 1 1-22 22" fill="none" stroke="#F2B544" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="364" cy="206" r="6" fill="#235C9F"/>
+  <rect x="258" y="196" width="60" height="8" rx="4" fill="#DCEBFA"/>
+  <rect x="258" y="212" width="44" height="8" rx="4" fill="#DCEBFA"/>
+  <rect x="258" y="228" width="52" height="8" rx="4" fill="#DCEBFA"/>
+
+  <!-- Arrow 2 -->
+  <path d="M408 141h22v-9l16 18-16 18v-9h-22z" fill="#235C9F"/>
+
+  <!-- Panel C: application schedule board -->
+  <rect x="448" y="48" width="160" height="204" rx="14" fill="#F6FAFF" stroke="#235C9F" stroke-width="3"/>
+  <rect x="462" y="66" width="40" height="8" rx="4" fill="#235C9F"/>
+  <rect x="508" y="66" width="40" height="8" rx="4" fill="#2F6DB5"/>
+  <rect x="554" y="66" width="40" height="8" rx="4" fill="#8DC2EE"/>
+  <rect x="462" y="82" width="40" height="112" rx="6" fill="#EDF4FC"/>
+  <rect x="508" y="82" width="40" height="112" rx="6" fill="#EDF4FC"/>
+  <rect x="554" y="82" width="40" height="112" rx="6" fill="#EDF4FC"/>
+  <rect x="467" y="88" width="30" height="18" rx="4" fill="#DCEBFA" stroke="#8DC2EE" stroke-width="1.5"/>
+  <rect x="467" y="112" width="30" height="18" rx="4" fill="#DCEBFA" stroke="#8DC2EE" stroke-width="1.5"/>
+  <rect x="467" y="136" width="30" height="18" rx="4" fill="#DCEBFA" stroke="#8DC2EE" stroke-width="1.5"/>
+  <rect x="513" y="88" width="30" height="18" rx="4" fill="#DCEBFA" stroke="#8DC2EE" stroke-width="1.5"/>
+  <rect x="513" y="112" width="30" height="18" rx="4" fill="#F2B544"/>
+  <rect x="559" y="88" width="30" height="18" rx="4" fill="#DCEBFA" stroke="#8DC2EE" stroke-width="1.5"/>
+  <rect x="462" y="206" width="132" height="32" rx="8" fill="#FFFDF5" stroke="#B5D7F4" stroke-width="2"/>
+  <circle cx="478" cy="222" r="4.5" fill="#8DC2EE"/>
+  <circle cx="496" cy="222" r="4.5" fill="#8DC2EE"/>
+  <circle cx="514" cy="222" r="4.5" fill="#F2B544"/>
+  <circle cx="532" cy="222" r="4.5" fill="#8DC2EE"/>
+  <circle cx="550" cy="222" r="4.5" fill="#F2B544"/>
+  <circle cx="568" cy="222" r="4.5" fill="#8DC2EE"/>
+</svg>

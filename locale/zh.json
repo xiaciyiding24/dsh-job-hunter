@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "求职军师",
+    "description": "覆盖校招、社招、实习与体制内的全流程求职工具：建档与校验、可核验的检索计划与时间线、JD 解析与 8 维可解释匹配、证据分级雇主背调、ATS 友好定制简历与求职信、逐项同意的网申填写计划与回读校验、投递看板与 ICS 日历导出、面试题包（含 AI 视频面）、谈薪脚本、offer 对比与完整求职简报，通过 24 个 mcp__jobhunter__* 工具接入 DSH（23 个流程工具 + check_environment）。纯 Python 标准库实现：需要本机 Python 3.10+ 解释器，无需 pip 安装任何依赖、无需 API Key；建议先调用 mcp__jobhunter__check_environment 自检环境。引擎完全离线运行，不虚构岗位与候选人事实；联网检索与网申填写由宿主工具完成。个人数据（档案、投递看板、导出的日历）仅保存在本机 ~/.job_hunter，不出网。若 PATH 中没有 Python 3.10+，可在启动 DSH 前把环境变量 JOBHUNTER_PYTHON 设为解释器绝对路径。停用插件会移除工具与指南，但不删除 ~/.job_hunter 中的数据。所有结果仅作决策辅助，不保证任何岗位、面试或 offer。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

@@ -1,0 +1,44 @@
+# dsh-job-hunter bundle patch layer.
+#
+# Two rows make up the DSH plugin:
+#   1. dsh-job-hunter-mcp   - the in-box MCP client bridge launches the
+#      packaged Python stdio server through scripts/dsh_mcp_launcher.cjs.
+#   2. dsh-job-hunter-guide - the in-box skill-filesystem provider exposes
+#      the bundled job-hunter usage guide in skill/job-hunter.
+#
+# Paths are resolved from the installed package (Loader baseUrl), never from
+# the current working directory. Set JOBHUNTER_PYTHON before starting DSH
+# when Python 3.10+ is not on PATH.
+
+- insert:
+    - id: dsh-job-hunter-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: jobhunter
+        transport: stdio
+        command: !!js process.execPath
+        args:
+          - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-job-hunter/package.json')), 'scripts', 'dsh_mcp_launcher.cjs')
+        cwd: !!js process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-job-hunter/package.json'))
+        toolCallTimeoutMs: 120000
+        startupTimeoutMs: 30000
+        closeTimeoutMs: 5000
+        failOnStartupError: false
+        reconnect:
+          enabled: true
+          initialDelayMs: 500
+          maxDelayMs: 30000
+          maxAttempts: 10
+        env:
+          ELECTRON_RUN_AS_NODE: '1'
+          PYTHONUTF8: '1'
+          PYTHONIOENCODING: 'utf-8'
+          JOBHUNTER_PYTHON: !!js process.env.JOBHUNTER_PYTHON || ''
+
+    - id: dsh-job-hunter-guide
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: dsh-job-hunter-plugin
+        includeDefaultRoots: false
+        watch: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-job-hunter/package.json')), 'skill')
