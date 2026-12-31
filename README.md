@@ -1,5 +1,10 @@
 # dsh-job-hunter · 求职军师 / Job Hunter
 
+**GitHub / GitHub**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-job-hunter/stargazers) · [Download source ZIP / 下载源码 ZIP](https://github.com/xiaciyiding24/dsh-job-hunter/archive/refs/heads/main.zip)
+
+> This is a source archive, not a prebuilt plugin package. Use the DSH marketplace installation instructions below. / 此链接为源码归档，不是预构建插件包；安装请按下文 DSH 插件市场说明操作。
+
+
 [English](#english) | [中文](#中文)
 
 ## English
